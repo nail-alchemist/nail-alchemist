@@ -1,12 +1,6 @@
 window.NA_SLOTS = {
-  "stand": "02.12.2026 10:30",
+  "stand": "02.12.2026 12:45",
   "slots": [
-    {
-      "iso": "2026-12-02T14:00",
-      "datum": "02.12.2026",
-      "zeit": "14:00",
-      "wochentag": "Mittwoch"
-    },
     {
       "iso": "2026-12-03T09:00",
       "datum": "03.12.2026",
@@ -54,12 +48,6 @@ window.NA_SLOTS = {
       "datum": "10.12.2026",
       "zeit": "18:00",
       "wochentag": "Donnerstag"
-    },
-    {
-      "iso": "2026-12-11T09:00",
-      "datum": "11.12.2026",
-      "zeit": "09:00",
-      "wochentag": "Freitag"
     },
     {
       "iso": "2026-12-11T13:00",
