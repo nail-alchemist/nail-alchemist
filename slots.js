@@ -1,5 +1,5 @@
 window.NA_SLOTS = {
-  "stand": "20.12.2026 18:15",
+  "stand": "22.12.2026 11:30",
   "slots": [
     {
       "iso": "2027-01-07T14:00",
@@ -146,12 +146,6 @@ window.NA_SLOTS = {
       "wochentag": "Donnerstag"
     },
     {
-      "iso": "2027-01-21T14:00",
-      "datum": "21.01.2027",
-      "zeit": "14:00",
-      "wochentag": "Donnerstag"
-    },
-    {
       "iso": "2027-01-21T18:00",
       "datum": "21.01.2027",
       "zeit": "18:00",
@@ -233,12 +227,6 @@ window.NA_SLOTS = {
       "iso": "2027-01-28T14:00",
       "datum": "28.01.2027",
       "zeit": "14:00",
-      "wochentag": "Donnerstag"
-    },
-    {
-      "iso": "2027-01-28T18:00",
-      "datum": "28.01.2027",
-      "zeit": "18:00",
       "wochentag": "Donnerstag"
     }
   ]
