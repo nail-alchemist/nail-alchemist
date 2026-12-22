@@ -1,5 +1,5 @@
 window.NA_SLOTS = {
-  "stand": "22.12.2026 16:00",
+  "stand": "22.12.2026 17:30",
   "slots": [
     {
       "iso": "2027-01-07T14:00",
@@ -23,12 +23,6 @@ window.NA_SLOTS = {
       "iso": "2027-01-08T14:00",
       "datum": "08.01.2027",
       "zeit": "14:00",
-      "wochentag": "Freitag"
-    },
-    {
-      "iso": "2027-01-08T18:00",
-      "datum": "08.01.2027",
-      "zeit": "18:00",
       "wochentag": "Freitag"
     },
     {
